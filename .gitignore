@@ -1,0 +1,11 @@
+# Ignore Compile Results
+*.class
+*.jar
+
+# Ignore Maven Build 
+target/
+
+# Ignore IDE Settings
+./idea
+*.iml
+.vscode/
